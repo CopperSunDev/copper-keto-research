@@ -3,7 +3,7 @@
   "indexName": "Keto Research",
   "liveUrl": "https://coppersuncompanion.com/keto/research",
   "appUrl": "https://coppersuncompanion.com/keto",
-  "lastVerified": "September 2026",
+  "lastVerified": "December 2026",
   "healthDomain": true,
   "generated": "derived from canonical config; do not hand-edit",
   "topics": [
@@ -263,7 +263,7 @@
           "type": "paper",
           "source": "Budoff M, et al. — JACC: Advances, 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39372369/",
-          "capsule": "Copper Keto Companion research surfaced this report because it covers what very high LDL on keto means for arterial plaque. In a matched imaging study of 80 long-term ketogenic dieters with very high LDL, mean 272 mg/dL, versus 80 controls, coronary plaque scores did not differ significantly between the groups, and LDL did not track with plaque in either. It is a single cross-sectional snapshot rather than an outcomes trial, so it cannot establish long-term safety.",
+          "capsule": "Copper Keto Companion research surfaced this report because it covers what very high LDL on keto means for arterial plaque. In a matched imaging study of 80 long-term ketogenic dieters with very high LDL, mean 272 mg/dL, versus 80 controls, coronary plaque scores did not differ significantly between the groups, and LDL did not track with plaque in either. It is a single cross-sectional snapshot rather than an outcomes trial, so it cannot establish long-term safety. A separate one-year follow-up paper from the same project (JACC: Advances, 2025) was retracted in 2026 and is not listed here.",
           "examines": "a plaque-imaging comparison of high-LDL keto dieters and matched controls.",
           "whyIncluded": "a plaque-imaging comparison of high-LDL keto dieters and matched controls."
         },
@@ -518,7 +518,7 @@
           "type": "paper",
           "source": "Iatan I, et al. — JACC: Advances, 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39081652/",
-          "capsule": "Copper Keto Companion research surfaced this report because it covers a cardiovascular outcome signal associated with a low-carbohydrate high-fat diet. In a UK Biobank analysis of 305 participants identified as following a low-carbohydrate high-fat diet (matched to 1,220 standard-diet controls), major adverse cardiovascular events occurred in 9.8% vs 4.3% over 11.8 years (unadjusted HR 2.18, 95% CI 1.39–3.43). LDL-C and apolipoprotein B were significantly higher in the low-carbohydrate group. The study's key limitation is that diet was assessed from a single 24-hour dietary recall, which is a poor measure of habitual intake; the 305-person dietary group is small, and the design is observational.",
+          "capsule": "Copper Keto Companion research surfaced this report because it covers a cardiovascular outcome signal associated with a low-carbohydrate high-fat diet. In a UK Biobank analysis of 305 participants identified as following a low-carbohydrate high-fat diet (matched to 1,220 standard-diet controls), major adverse cardiovascular events occurred in 9.8% vs 4.3% over 11.8 years (hazard ratio 2.18 after adjustment for diabetes, high blood pressure, smoking, and obesity, 95% CI 1.39–3.43). LDL-C and apolipoprotein B were significantly higher in the low-carbohydrate group. The study's key limitation is that diet was assessed from a single 24-hour dietary recall, which is a poor measure of habitual intake; the 305-person dietary group is small, and the design is observational.",
           "examines": "a UK Biobank cohort analysis of cardiovascular events in people self-reporting a low-carbohydrate high-fat diet.",
           "whyIncluded": "an observational cohort study linking a low-carbohydrate high-fat diet to elevated LDL, apoB, and major cardiovascular events."
         },
@@ -560,25 +560,25 @@
           "title": "LCHF Diet and Exercise Economy in Elite Race Walkers (RCT)",
           "type": "paper",
           "source": "Burke LM, et al. — The Journal of Physiology, 2017",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/27765001/",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28012184/",
           "capsule": "Copper Keto Companion research surfaced this report because it covers how a low-carbohydrate high-fat diet affects high-intensity athletic performance — including an adverse finding. In a randomised trial of 29 elite race walkers assigned to high-carbohydrate, periodised carbohydrate, or low-carb high-fat diets over three weeks of intensified training, the low-carb high-fat group markedly increased fat oxidation during exercise but showed no improvement in 10km time trial performance. The high-carbohydrate and periodised groups improved by approximately 6.6% and 5.3% respectively. The authors attribute the performance gap to impaired exercise economy — the low-carb group required more oxygen at race-relevant speeds. This study is specific to high-intensity race walking and a 3-week adaptation window.",
           "examines": "a randomised trial of how a low-carbohydrate high-fat diet affects exercise economy and performance in elite race walkers during intensified training.",
           "whyIncluded": "a randomised trial finding that a low-carb high-fat diet impairs exercise economy and blunts training-adaptation gains in elite high-intensity athletes."
         },
         {
-          "title": "Keto-Adaptation and Endurance Performance in Athletes (RCT, 12 Weeks)",
+          "title": "Keto-Adaptation and Endurance Performance in Athletes (Non-Randomized Trial, 12 Weeks)",
           "type": "paper",
           "source": "McSwiney FT, et al. — Metabolism, 2018",
           "url": "https://pubmed.ncbi.nlm.nih.gov/29108901/",
-          "capsule": "Copper Keto Companion research surfaced this report because it covers how a 12-week ketogenic diet affects body composition and performance in endurance-trained athletes. In a randomised trial of 20 male endurance athletes, the low-carbohydrate ketogenic group showed substantially greater reductions in body mass and fat percentage than the high-carbohydrate group. Sprint peak power and critical power improved in the ketogenic group. A 100km time trial showed no statistically significant difference between groups, though the ketogenic group trended faster. Fat oxidation was significantly greater in the ketogenic group throughout the trial. The sample is small (9 in the ketogenic group) and the 12-week adaptation window may not reflect longer-term responses.",
-          "examines": "a 12-week randomised trial of the ketogenic diet's effects on body composition and endurance performance in male endurance athletes.",
-          "whyIncluded": "an RCT showing improved body composition and maintained or improved power metrics in endurance athletes after 12-week keto-adaptation."
+          "capsule": "Copper Keto Companion research surfaced this report because it covers how a 12-week ketogenic diet affects body composition and performance in endurance-trained athletes. In a trial of 20 male endurance athletes who chose their own diet group, the low-carbohydrate ketogenic group showed substantially greater reductions in body mass and fat percentage than the high-carbohydrate group. Sprint peak power and critical power improved in the ketogenic group. A 100km time trial showed no statistically significant difference between groups, though the ketogenic group trended faster. Fat oxidation was significantly greater in the ketogenic group throughout the trial. The athletes were not randomized, the sample is small (9 in the ketogenic group), and the 12-week adaptation window may not reflect longer-term responses.",
+          "examines": "a 12-week non-randomized trial of the ketogenic diet's effects on body composition and endurance performance in male endurance athletes.",
+          "whyIncluded": "a controlled but non-randomized trial reporting body composition and power metrics in endurance athletes after 12-week keto-adaptation."
         },
         {
           "title": "Nutritional Ketosis Alters Fuel Preference in Athletes (Multi-Study)",
           "type": "paper",
           "source": "Cox PJ, et al. — Cell Metabolism, 2016",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/27475062/",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27475046/",
           "capsule": "Copper Keto Companion research surfaced this report because it covers the mechanism by which ketosis changes fuel use during exercise. Across five sub-studies with 39 high-performance athletes, the 2016 Cell Metabolism paper found that nutritional ketosis — achieved via ketone ester drinks rather than a ketogenic diet — decreased muscle glycolysis and plasma lactate during exercise while enhancing intramuscular fat oxidation, even in the presence of normal muscle glycogen and co-ingested carbohydrates. An important limitation: the ketosis was induced with exogenous ketone esters, not by dietary carbohydrate restriction. This isolates the effect of ketone bodies themselves from the broader metabolic changes that accompany a ketogenic diet, so the findings may not translate directly to dietary keto.",
           "examines": "a multi-study investigation of how ketosis — induced via ketone ester drinks — alters fuel use during exercise in high-performance athletes.",
           "whyIncluded": "a Cell Metabolism study on the mechanism of ketosis altering fuel preference during exercise, with the important caveat that ketosis was induced by ketone esters, not dietary keto."
@@ -603,7 +603,7 @@
           "title": "Exogenous Ketone Bodies and Cognition Across Health and Disease (Systematic Review and Meta-Analysis)",
           "type": "paper",
           "source": "Bonnechère B, et al. — Frontiers in Nutrition, 2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/41001501/",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42063954/",
           "capsule": "Copper Keto Companion research surfaced this report because it covers how much exogenous ketones change cognition. A 2026 systematic review and meta-analysis pooled 29 protocols and 1,117 participants and found a small overall improvement in cognition (standardized mean difference 0.29, 95% CI 0.16 to 0.41), with a larger effect in healthy people (0.36) than in those with mild cognitive impairment or Alzheimer's disease (0.15), a difference that was not statistically significant (P=0.077). The interventions and outcome tests varied widely, and the lower bound of the impaired-group effect sat near zero.",
           "examines": "a meta-analysis of exogenous-ketone effects on cognition in healthy and impaired groups.",
           "whyIncluded": "a meta-analysis of exogenous ketones and cognition across populations."
@@ -649,7 +649,7 @@
           "type": "paper",
           "source": "Manolopoulos A, et al. — Alzheimer's & Dementia, 2025",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12739581/",
-          "capsule": "Copper Keto Companion research surfaced this report because it covers whether a ketone ester reaches the brain and shifts cognition in older adults at metabolic risk. In a four-week double-blind randomized trial, 50 cognitively intact adults over 55 with metabolic syndrome took an oral ketone ester or placebo three times a day, and brain beta-hydroxybutyrate rose and brain glutamate fell (both P<0.001) on imaging, while cognitive measures only trended (for example logical memory P=0.052 and gist recall P=0.07) without reaching significance. The endpoints were largely mechanistic surrogates, the dosing lasted only four weeks, and the participants were not cognitively impaired.",
+          "capsule": "Copper Keto Companion research surfaced this report because it covers whether a ketone ester reaches the brain and shifts cognition in older adults at metabolic risk. In a four-week double-blind randomized trial, 50 cognitively intact adults over 55 with metabolic syndrome took an oral ketone ester or placebo three times a day, and brain beta-hydroxybutyrate rose and brain glutamate fell (both P<0.001) on imaging, while cognitive measures only trended (for example logical memory P=0.052 and gist recall P=0.07) without reaching significance. The results were reported as a conference abstract rather than a full paper, the endpoints were largely mechanistic surrogates, the dosing lasted only four weeks, and the participants were not cognitively impaired.",
           "examines": "a four-week trial of a ketone ester on brain metabolism and cognition.",
           "whyIncluded": "a randomized trial of ketone-ester brain target engagement and cognition."
         }
@@ -674,7 +674,7 @@
           "type": "paper",
           "source": "Burén J, et al. — Nutrients, 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38999778/",
-          "capsule": "Copper Keto Companion research surfaced this report because it covers how a ketogenic diet changes lean versus fat mass. In a four-week randomized controlled-feeding trial of 17 healthy young normal-weight women with ketosis confirmed by blood beta-hydroxybutyrate, lean mass fell by 1.45 kg (95% CI 1.00 to 1.90, P<0.001) and fat mass fell by 0.66 kg (95% CI 0.32 to 1.00, P<0.001), so the drop in lean mass was about twice the drop in fat mass. The trial lasted only four weeks and had no resistance-training arm, so early water and glycogen shifts cannot be separated from tissue loss.",
+          "capsule": "Copper Keto Companion research surfaced this report because it covers how a ketogenic diet changes lean versus fat mass. In a four-week randomized controlled-feeding trial of 17 healthy young normal-weight women with ketosis confirmed by blood beta-hydroxybutyrate, lean mass fell by 1.45 kg (95% CI 1.00 to 1.90, P<0.001) and fat mass fell by 0.66 kg (95% CI 0.32 to 1.00, P<0.001), so the drop in lean mass was about twice the drop in fat mass. The trial lasted only four weeks, and body scans count water as lean mass, so early water and glycogen shifts cannot be fully separated from tissue loss.",
           "examines": "a four-week controlled-feeding trial of keto and lean-versus-fat mass in lean women.",
           "whyIncluded": "a controlled-feeding trial of a ketogenic diet and body composition in lean women."
         },

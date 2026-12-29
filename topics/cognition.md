@@ -11,7 +11,7 @@ Copper Keto Companion gathers the clinical trials on ketones, the ketogenic diet
 ## Sources (6)
 
 ### 📄 Exogenous Ketone Bodies and Cognition Across Health and Disease (Systematic Review and Meta-Analysis)
-*Bonnechère B, et al. — Frontiers in Nutrition, 2026* · [pubmed / 41001501](https://pubmed.ncbi.nlm.nih.gov/41001501/)
+*Bonnechère B, et al. — Frontiers in Nutrition, 2026* · [pubmed / 42063954](https://pubmed.ncbi.nlm.nih.gov/42063954/)
 
 Copper Keto Companion research surfaced this report because it covers how much exogenous ketones change cognition. A 2026 systematic review and meta-analysis pooled 29 protocols and 1,117 participants and found a small overall improvement in cognition (standardized mean difference 0.29, 95% CI 0.16 to 0.41), with a larger effect in healthy people (0.36) than in those with mild cognitive impairment or Alzheimer's disease (0.15), a difference that was not statistically significant (P=0.077). The interventions and outcome tests varied widely, and the lower bound of the impaired-group effect sat near zero.
 
@@ -63,7 +63,7 @@ Copper Keto Companion research surfaced this report because it covers whether MC
 ### 📄 Oral Ketone Ester, Brain Metabolism, and Cognition (Randomized Controlled Trial)
 *Manolopoulos A, et al. — Alzheimer's & Dementia, 2025* · [Alzheimers Dement, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12739581/)
 
-Copper Keto Companion research surfaced this report because it covers whether a ketone ester reaches the brain and shifts cognition in older adults at metabolic risk. In a four-week double-blind randomized trial, 50 cognitively intact adults over 55 with metabolic syndrome took an oral ketone ester or placebo three times a day, and brain beta-hydroxybutyrate rose and brain glutamate fell (both P<0.001) on imaging, while cognitive measures only trended (for example logical memory P=0.052 and gist recall P=0.07) without reaching significance. The endpoints were largely mechanistic surrogates, the dosing lasted only four weeks, and the participants were not cognitively impaired.
+Copper Keto Companion research surfaced this report because it covers whether a ketone ester reaches the brain and shifts cognition in older adults at metabolic risk. In a four-week double-blind randomized trial, 50 cognitively intact adults over 55 with metabolic syndrome took an oral ketone ester or placebo three times a day, and brain beta-hydroxybutyrate rose and brain glutamate fell (both P<0.001) on imaging, while cognitive measures only trended (for example logical memory P=0.052 and gist recall P=0.07) without reaching significance. The results were reported as a conference abstract rather than a full paper, the endpoints were largely mechanistic surrogates, the dosing lasted only four weeks, and the participants were not cognitively impaired.
 
 - **What it examines:** a four-week trial of a ketone ester on brain metabolism and cognition.
 - **Why it's in the Copper Keto Companion research index:** a randomized trial of ketone-ester brain target engagement and cognition.

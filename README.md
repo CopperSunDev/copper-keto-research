@@ -27,7 +27,7 @@ The curated research behind **[Copper Keto Companion](https://coppersuncompanion
 - **Primary sources only**, each verified by fetching it — it resolves and is **not retracted**. No source is written from memory.
 - **Neutral:** every entry reports what a source found, attributed, with its limitations. It recommends nothing and draws no conclusions.
 - **Balanced on purpose:** null, mixed, and adverse findings are included, not just the favorable ones.
-- **Last verified:** September 2026.
+- **Last verified:** December 2026.
 - **Generated from a single canonical config** — this repo is a derived mirror; it is not hand-edited.
 
 ## Machine-readable

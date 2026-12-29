@@ -23,7 +23,7 @@ Copper Keto Companion research surfaced this report because it covers what the p
 ### 📄 A Ketogenic Diet and Body Composition in Lean Young Women (Controlled-Feeding RCT)
 *Burén J, et al. — Nutrients, 2024* · [pubmed / 38999778](https://pubmed.ncbi.nlm.nih.gov/38999778/)
 
-Copper Keto Companion research surfaced this report because it covers how a ketogenic diet changes lean versus fat mass. In a four-week randomized controlled-feeding trial of 17 healthy young normal-weight women with ketosis confirmed by blood beta-hydroxybutyrate, lean mass fell by 1.45 kg (95% CI 1.00 to 1.90, P<0.001) and fat mass fell by 0.66 kg (95% CI 0.32 to 1.00, P<0.001), so the drop in lean mass was about twice the drop in fat mass. The trial lasted only four weeks and had no resistance-training arm, so early water and glycogen shifts cannot be separated from tissue loss.
+Copper Keto Companion research surfaced this report because it covers how a ketogenic diet changes lean versus fat mass. In a four-week randomized controlled-feeding trial of 17 healthy young normal-weight women with ketosis confirmed by blood beta-hydroxybutyrate, lean mass fell by 1.45 kg (95% CI 1.00 to 1.90, P<0.001) and fat mass fell by 0.66 kg (95% CI 0.32 to 1.00, P<0.001), so the drop in lean mass was about twice the drop in fat mass. The trial lasted only four weeks, and body scans count water as lean mass, so early water and glycogen shifts cannot be fully separated from tissue loss.
 
 - **What it examines:** a four-week controlled-feeding trial of keto and lean-versus-fat mass in lean women.
 - **Why it's in the Copper Keto Companion research index:** a controlled-feeding trial of a ketogenic diet and body composition in lean women.

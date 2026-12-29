@@ -33,7 +33,7 @@ Copper Keto Companion research surfaced this report because it covers who tends 
 ### 📄 Carbohydrate Restriction, Elevated LDL, and Atherosclerosis (The KETO Trial)
 *Budoff M, et al. — JACC: Advances, 2024* · [JACC Advances, 2024](https://pubmed.ncbi.nlm.nih.gov/39372369/)
 
-Copper Keto Companion research surfaced this report because it covers what very high LDL on keto means for arterial plaque. In a matched imaging study of 80 long-term ketogenic dieters with very high LDL, mean 272 mg/dL, versus 80 controls, coronary plaque scores did not differ significantly between the groups, and LDL did not track with plaque in either. It is a single cross-sectional snapshot rather than an outcomes trial, so it cannot establish long-term safety.
+Copper Keto Companion research surfaced this report because it covers what very high LDL on keto means for arterial plaque. In a matched imaging study of 80 long-term ketogenic dieters with very high LDL, mean 272 mg/dL, versus 80 controls, coronary plaque scores did not differ significantly between the groups, and LDL did not track with plaque in either. It is a single cross-sectional snapshot rather than an outcomes trial, so it cannot establish long-term safety. A separate one-year follow-up paper from the same project (JACC: Advances, 2025) was retracted in 2026 and is not listed here.
 
 - **What it examines:** a plaque-imaging comparison of high-LDL keto dieters and matched controls.
 - **Why it's in the Copper Keto Companion research index:** a plaque-imaging comparison of high-LDL keto dieters and matched controls.

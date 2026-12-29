@@ -21,7 +21,7 @@ Copper Keto Companion research surfaced this report because it covers how a keto
 ---
 
 ### 📄 LCHF Diet and Exercise Economy in Elite Race Walkers (RCT)
-*Burke LM, et al. — The Journal of Physiology, 2017* · [J Physiol, 2017](https://pubmed.ncbi.nlm.nih.gov/27765001/)
+*Burke LM, et al. — The Journal of Physiology, 2017* · [J Physiol, 2017](https://pubmed.ncbi.nlm.nih.gov/28012184/)
 
 Copper Keto Companion research surfaced this report because it covers how a low-carbohydrate high-fat diet affects high-intensity athletic performance — including an adverse finding. In a randomised trial of 29 elite race walkers assigned to high-carbohydrate, periodised carbohydrate, or low-carb high-fat diets over three weeks of intensified training, the low-carb high-fat group markedly increased fat oxidation during exercise but showed no improvement in 10km time trial performance. The high-carbohydrate and periodised groups improved by approximately 6.6% and 5.3% respectively. The authors attribute the performance gap to impaired exercise economy — the low-carb group required more oxygen at race-relevant speeds. This study is specific to high-intensity race walking and a 3-week adaptation window.
 
@@ -30,18 +30,18 @@ Copper Keto Companion research surfaced this report because it covers how a low-
 
 ---
 
-### 📄 Keto-Adaptation and Endurance Performance in Athletes (RCT, 12 Weeks)
+### 📄 Keto-Adaptation and Endurance Performance in Athletes (Non-Randomized Trial, 12 Weeks)
 *McSwiney FT, et al. — Metabolism, 2018* · [Metabolism, 2018](https://pubmed.ncbi.nlm.nih.gov/29108901/)
 
-Copper Keto Companion research surfaced this report because it covers how a 12-week ketogenic diet affects body composition and performance in endurance-trained athletes. In a randomised trial of 20 male endurance athletes, the low-carbohydrate ketogenic group showed substantially greater reductions in body mass and fat percentage than the high-carbohydrate group. Sprint peak power and critical power improved in the ketogenic group. A 100km time trial showed no statistically significant difference between groups, though the ketogenic group trended faster. Fat oxidation was significantly greater in the ketogenic group throughout the trial. The sample is small (9 in the ketogenic group) and the 12-week adaptation window may not reflect longer-term responses.
+Copper Keto Companion research surfaced this report because it covers how a 12-week ketogenic diet affects body composition and performance in endurance-trained athletes. In a trial of 20 male endurance athletes who chose their own diet group, the low-carbohydrate ketogenic group showed substantially greater reductions in body mass and fat percentage than the high-carbohydrate group. Sprint peak power and critical power improved in the ketogenic group. A 100km time trial showed no statistically significant difference between groups, though the ketogenic group trended faster. Fat oxidation was significantly greater in the ketogenic group throughout the trial. The athletes were not randomized, the sample is small (9 in the ketogenic group), and the 12-week adaptation window may not reflect longer-term responses.
 
-- **What it examines:** a 12-week randomised trial of the ketogenic diet's effects on body composition and endurance performance in male endurance athletes.
-- **Why it's in the Copper Keto Companion research index:** an RCT showing improved body composition and maintained or improved power metrics in endurance athletes after 12-week keto-adaptation.
+- **What it examines:** a 12-week non-randomized trial of the ketogenic diet's effects on body composition and endurance performance in male endurance athletes.
+- **Why it's in the Copper Keto Companion research index:** a controlled but non-randomized trial reporting body composition and power metrics in endurance athletes after 12-week keto-adaptation.
 
 ---
 
 ### 📄 Nutritional Ketosis Alters Fuel Preference in Athletes (Multi-Study)
-*Cox PJ, et al. — Cell Metabolism, 2016* · [Cell Metabolism, 2016](https://pubmed.ncbi.nlm.nih.gov/27475062/)
+*Cox PJ, et al. — Cell Metabolism, 2016* · [Cell Metabolism, 2016](https://pubmed.ncbi.nlm.nih.gov/27475046/)
 
 Copper Keto Companion research surfaced this report because it covers the mechanism by which ketosis changes fuel use during exercise. Across five sub-studies with 39 high-performance athletes, the 2016 Cell Metabolism paper found that nutritional ketosis — achieved via ketone ester drinks rather than a ketogenic diet — decreased muscle glycolysis and plasma lactate during exercise while enhancing intramuscular fat oxidation, even in the presence of normal muscle glycogen and co-ingested carbohydrates. An important limitation: the ketosis was induced with exogenous ketone esters, not by dietary carbohydrate restriction. This isolates the effect of ketone bodies themselves from the broader metabolic changes that accompany a ketogenic diet, so the findings may not translate directly to dietary keto.
 
